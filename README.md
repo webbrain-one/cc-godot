@@ -1,10 +1,12 @@
+
+
 # Godot Development Plugin for Claude Code
 
 A comprehensive Claude Code plugin for Godot game development with namespaced commands, intelligent agents, and automated environment setup.
 
 ## Features
 
-- **🎮 Namespaced Commands** - `/gd:setup`, `/gd:init-game`, `/gd:run`, `/gd:stop`
+- **🎮 Namespaced Commands** - `/gd:setup`, `/gd:init-game`, `/gd:run`, `/gd:stop`, `/gd:restart`
 - **🤖 Game Planning Agent** - Interactive AI-assisted game design
 - **🧠 Godot Expertise Skill** - Automatic activation for Godot-specific questions
 - **🔧 Environment Validation** - Automatic checks on session start
